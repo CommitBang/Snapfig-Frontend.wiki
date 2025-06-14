@@ -23,3 +23,33 @@
 6. **다크 모드 & 접근성 지원**
     - 다크/라이트 테마 전환
     - 텍스트 크기 조절, VoiceOver/TalkBack 최적화
+
+--- 
+## 화면예시
+
+### 📱 메인 화면 - 문서 관리
+<img src="docs/assets/MainView.PNG" width="300" alt="메인 화면">
+
+- **간편한 PDF 추가**: 기기에서 PDF 파일을 선택하면 자동으로 OCR 처리
+
+### 📚 최근 문서 - 학습 이력 관리
+<img src="docs/assets/RecentView.PNG" width="300" alt="최근 문서 화면">
+
+### 🔗 Figure 매핑 - 스마트 연결
+<img src="docs/assets/FigureLink.PNG" width="300" alt="Figure 매핑 기능">
+
+- **자동 Figure 인식**: OCR 기술로 문서 내 모든 Figure 자동 탐지
+- **참조 텍스트 연결**: "Figure 1.2", "그림 3-4" 등의 참조를 자동으로 해당 Figure와 연결
+- **시각적 하이라이트**: 선택한 Figure와 관련된 텍스트를 시각적으로 강조 표시
+
+### 🤖 AI 어시스턴트 - 실시간 학습 도우미
+<img src="docs/assets/AIAssitant.PNG" width="300" alt="AI 어시스턴트">
+
+- **다중 AI 프로바이더**: OpenAI GPT-4, Google Gemini 지원
+- **드래그 가능한 채팅창**: 화면을 가리지 않도록 자유롭게 위치 조정 가능
+
+### 💡 Figure 질의응답 - 심화 학습
+<img src="docs/assets/AskFigure.PNG" width="300" alt="Figure 질의응답">
+
+- **터치 기반 선택**: Figure 영역을 터치하면 즉시 AI 분석 시작
+- **추가 질문 가능**: "이 그래프에서 x축은 무엇을 의미하나요?" 등 구체적 질문
