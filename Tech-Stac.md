@@ -3,20 +3,20 @@
 ## Front-end
 
 - **Framework**: Flutter 3.7.2+ (Dart 3.0+)
-- **Architecture**: MVVM (ChangeNotifier, InheritedWidget)
+- **Architecture**: Clean Architecture + MVVM (ChangeNotifier, InheritedWidget)
 - **UI**: Material Design, Custom Themes
 - **PDF 라이브러리**: pdfrx
-- **State Management**: Provider 패턴
+- **State Management**: Provider Pattern
 - **Local DB**: Isar (NoSQL)
 
+### 핵심 라이브러리
+```yaml
+dependencies:
+  pdfrx: ^1.1.28           # PDF 렌더링
+  isar: ^3.1.0+1           # 로컬 데이터베이스
+  file_picker: ^10.1.9     # 파일 선택
+  http: ^1.4.0             # HTTP 클라이언트
+  provider: ^6.0.5         # 상태 관리
+```
 ## Back-end
 
-### 주요 패키지
-
-```yaml
-file_picker: ^10.1.9
-shared_preferences: ^2.5.3
-path_provider: ^2.1.5
-vector_math: ^2.1.0
-http: ^1.4.0
-dio: ^4.0.0
