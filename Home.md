@@ -28,7 +28,7 @@ OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure �
 - [User Guide](User-Guide)  
 - [Developer Guide](Developer-Guide)  
 - [Roadmap](Roadmap)  
-- [Project Status/process](Project-Status-process)  
+- [Project Status/process](Project‐status-process)  
 - [API Reference](API-Reference)  
 - [Architecture](Architecture)  
 - [Design Decisions](Design-Decisions)  
