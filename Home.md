@@ -17,7 +17,7 @@ OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure �
 | ------ | -------------------------------------- | ----------------------------- |
 | 박철오 | QA 및 리뷰어, Back-end                  | Python, Java, Data Science    |
 | 차현준 | 문서 담당자, Back-end                    | Java, Python, Spring Boot     |
-| 이주환 | 문서 담당자, Front-end                   | Flutter, Dart, pdfrx          |
+| 이주환 | 문서 담당자, Front-end                   | Flutter, Dart, Python         |
 | 이재호 | 프로젝트 매니저, QA 및 리뷰어, Front-end | iOS, SwiftUI, C++, Embedded   |
 
 ## 📑 목차
