@@ -33,23 +33,23 @@
 - **간편한 PDF 추가**: 기기에서 PDF 파일을 선택하면 자동으로 OCR 처리
 
 ### 📚 최근 문서 - 학습 이력 관리
-<img src="docs/assets/RecentView.PNG" width="300" alt="최근 문서 화면">
+<img src="https://github.com/user-attachments/assets/ad39c892-f985-4909-8a40-a2730f55c5f9" width="900" alt="최근 문서 화면">
 
 ### 🔗 Figure 매핑 - 스마트 연결
-<img src="docs/assets/FigureLink.PNG" width="300" alt="Figure 매핑 기능">
+<img src="https://github.com/user-attachments/assets/0e056c17-7c95-4fec-82ad-5d6224efcf41" width="900" alt="Figure 매핑 기능">
 
 - **자동 Figure 인식**: OCR 기술로 문서 내 모든 Figure 자동 탐지
 - **참조 텍스트 연결**: "Figure 1.2", "그림 3-4" 등의 참조를 자동으로 해당 Figure와 연결
 - **시각적 하이라이트**: 선택한 Figure와 관련된 텍스트를 시각적으로 강조 표시
 
 ### 🤖 AI 어시스턴트 - 실시간 학습 도우미
-<img src="docs/assets/AIAssitant.PNG" width="300" alt="AI 어시스턴트">
+<img src="https://github.com/user-attachments/assets/33041c91-8367-417c-9cd1-98c5efbfa31d" width="900" alt="AI 어시스턴트">
 
 - **다중 AI 프로바이더**: OpenAI GPT-4, Google Gemini 지원
 - **드래그 가능한 채팅창**: 화면을 가리지 않도록 자유롭게 위치 조정 가능
 
 ### 💡 Figure 질의응답 - 심화 학습
-<img src="docs/assets/AskFigure.PNG" width="300" alt="Figure 질의응답">
+<img src="https://github.com/user-attachments/assets/08aa669e-585f-4cd0-b05a-3ef0e93c6431" width="900" alt="Figure 질의응답">
 
 - **터치 기반 선택**: Figure 영역을 터치하면 즉시 AI 분석 시작
 - **추가 질문 가능**: "이 그래프에서 x축은 무엇을 의미하나요?" 등 구체적 질문
