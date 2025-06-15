@@ -2,7 +2,38 @@
 
 ## 프로젝트 구조
 
+- **Clean Architecture & Feature-First** 패턴을 적용하여 확장성과 유지보수성을 확보했습니다. :contentReference[oaicite:0]{index=0}
+- **루트 디렉토리**  
+  - `lib/`: 메인 소스 코드 (앱 진입점 및 기능별 모듈)  
+  - `test/` · `integration_test/`: 단위·위젯·통합 테스트 코드  
+  - `assets/`: 이미지·아이콘·폰트·샘플 PDF 등 리소스 :contentReference[oaicite:1]{index=1}  
+  - `android/`, `ios/`: 플랫폼별 네이티브 코드  
+  - `docs/`: 설계·가이드 문서
 
+- **lib/ 상세 구조**  
+  - `main.dart`: 앱 실행 진입점  
+  - `core/`: 전역 상수, 테마, 유틸리티 함수 등 공통 요소   
+  - `features/`: 기능별 모듈  
+    - `home/`, `pdf_viewer/`, `settings/` 등  
+    - 각 모듈은 `models/` · `screens/` · `widgets/` 폴더로 구성  
+  - `shared/`: 재사용 가능한 서비스·위젯  
+    - `services/`: AI, OCR, PDF 처리, 내비게이션 등 비즈니스 로직 :contentReference[oaicite:2]{index=2}  
+    - `widgets/`: 문서 카드 등 공통 UI 컴포넌트  
+
+- **테스트 구조**  
+  - `test/unit/`, `test/widget/`, `test/integration/`로 기능별 테스트 구분  
+  - `integration_test/`에서 실제 PDF·OCR 프로바이더 통합 검증 :contentReference[oaicite:3]{index=3}
+
+- **데이터 흐름 (MVVM)**  
+```
+View (Widget)
+    ↕️
+ViewModel (Provider/ChangeNotifier)
+    ↕️
+Model (Service/Repository)
+    ↕️
+Data Source (API/Database)
+```
 ## 코딩 컨벤션
 - 커밋 메시지: `type(scope): 설명`
 - 브랜치: `feature/*`, `bugfix/*`, `hotfix/*`
