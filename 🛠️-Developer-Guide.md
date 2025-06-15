@@ -37,6 +37,26 @@ Data Source (API/Database)
 - 커밋 메시지: `type(scope): 설명`
 - 브랜치: `feature/*`, `bugfix/*`, `hotfix/*`
 - Dart 스타일: `flutter format`, `flutter analyze`
+### 파일 명명 규칙
+- **Screen**: `*_screen.dart` (예: `pdf_viewer_screen.dart`)
+- **Widget**: `*_widget.dart` 또는 기능명 (예: `pdf_card.dart`)
+- **Model**: `*_model.dart` (예: `document_model.dart`)
+- **Service**: `*_service.dart` (예: `ai_service.dart`)
+- **Provider**: `*_provider.dart` (예: `pdf_provider.dart`)
+
+### 클래스 명명 규칙
+- **Screen**: `*Screen` (예: `PDFViewerScreen`)
+- **Widget**: `*Widget` 또는 기능명 (예: `PDFCard`)
+- **Model**: `*Model` (예: `DocumentModel`)
+- **Service**: `*Service` (예: `AIService`)
+- **Provider**: `*Provider` (예: `PDFProvider`)
+
+### 디렉토리 구조 원칙
+1. **기능별 분리**: 각 기능은 독립적인 폴더로 관리
+2. **계층별 분리**: models, screens, widgets로 계층 분리
+3. **공통 요소 분리**: shared 폴더에서 재사용 가능한 요소 관리
+4. **테스트 구조 일치**: lib 구조와 동일한 test 구조 유지
+
 
 ## 빌드 스크립트
 - 모델 코드 생성: `build_runner`
