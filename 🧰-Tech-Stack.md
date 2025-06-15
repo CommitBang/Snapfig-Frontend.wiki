@@ -1,7 +1,9 @@
 # 🛠️ 기술 스택
 
 ## Front-end
-
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)](https://developer.apple.com/ios/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 - **Framework**: Flutter 3.7.2+ (Dart 3.0+)
 - **Architecture**: Clean Architecture + MVVM (ChangeNotifier, InheritedWidget)
 - **UI**: Material Design, Custom Themes
