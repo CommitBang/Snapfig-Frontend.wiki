@@ -28,7 +28,7 @@
 ## 화면예시
 
 ### 📱 메인 화면 - 문서 관리
-<img src="docs/assets/MainView.PNG" width="300" alt="메인 화면">
+<img src="https://github.com/user-attachments/assets/bf02ffed-b7d9-403e-94b1-68d61d0cee00" width="900" alt="메인 화면">
 
 - **간편한 PDF 추가**: 기기에서 PDF 파일을 선택하면 자동으로 OCR 처리
 
