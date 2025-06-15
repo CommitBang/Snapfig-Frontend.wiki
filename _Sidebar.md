@@ -6,7 +6,7 @@
 - [User Guide](User-Guide)  
 - [Developer Guide](Developer-Guide)  
 - [Roadmap](Roadmap)  
-- [Project Status/process](Project‐-status-process)  
+- [Project Status/process](Project‐status-process)  
 - [API Reference](API-Reference)  
 - [Architecture](Architecture)  
 - [Design Decisions](Design-Decisions)  
