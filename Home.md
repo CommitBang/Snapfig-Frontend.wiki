@@ -1,7 +1,5 @@
 # SnapFig Wiki Home
 
-![image](https://github.com/user-attachments/assets/124700b0-4980-4bf9-8057-217f14d18393)
-
 **대학생을 위한 스마트 PDF 학습 도구**
 SnapFig은 대학생들이 전공 서적을 보다 효율적으로 학습할 수 있도록 돕는 크로스플랫폼 모바일 애플리케이션입니다.  
 OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure 매핑 & 팝업 기능을 제공하여  
