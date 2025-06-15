@@ -1,7 +1,3 @@
-완성 후 삭제 - 백엔드(또는 AI 서버) 주요 REST/GraphQL 엔드포인트 정리
-
-요청·응답 예시, 인증 방식, 에러 코드 표
-
 # API Reference
 
 ## Base URL
