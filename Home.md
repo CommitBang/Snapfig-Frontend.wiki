@@ -12,6 +12,14 @@ OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure �
 [![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)](https://developer.apple.com/ios/)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 
+## 👥 팀원 구성
+| 이름   | 역할                                   | 주요 기술 스택                |
+| ------ | -------------------------------------- | ----------------------------- |
+| 박철오 | QA 및 리뷰어, Back-end                  | Python, Java, Data Science    |
+| 차현준 | 문서 담당자, Back-end                    | Java, Python, Spring Boot     |
+| 이주환 | 문서 담당자, Front-end                   | Flutter, Dart, pdfrx          |
+| 이재호 | 프로젝트 매니저, QA 및 리뷰어, Front-end | iOS, SwiftUI, C++, Embedded   |
+
 ## 📑 목차
 - [Getting Started](getting-started.md)
 - [Developer Guide](developer-guide.md)
@@ -19,8 +27,9 @@ OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure �
 - [Tech Stack](tech-stack.md)
 - [Development Process](development-process.md)
 - [Roadmap](roadmap.md)
-- [Tutorials & Examples](tutorials.md)
-- [Architecture](architecture.md)
+- [Project Status](project-status.md)
 - [API Reference](api-reference.md)
+- [Architecture](architecture.md)
 - [Design Decisions](design-decisions.md)
-- [Changelog](changelog.md)
+- [Glossary](glossary.md)
+- [Tutorials & Examples](tutorials.md)
